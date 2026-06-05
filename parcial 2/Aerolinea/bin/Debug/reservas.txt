@@ -1,0 +1,30 @@
+﻿══════════════════════════════════════════════
+  Fecha/Hora : 05/06/2026 12:49:57
+  Nombre     : allison reyes
+  ID         : 2-757-2343
+  Edad       : 19
+  Destino    : Panama
+  Frecuente  : Sí
+  Precio base: $200.00
+  Descuento  : NingunoCliente frecuente (10 %)
+  Mto. desc. : -$20.00
+  Subtotal   : $180.00
+  Impuesto   : +$12.60
+  TOTAL      : $192.60
+══════════════════════════════════════════════
+
+══════════════════════════════════════════════
+  Fecha/Hora : 05/06/2026 12:54:25
+  Nombre     : allison reyes
+  ID         : 2-757-2343
+  Edad       : 19
+  Destino    : Argentina
+  Frecuente  : Sí
+  Precio base: $400.00
+  Descuento  : NingunoCliente frecuente (10 %)
+  Mto. desc. : -$40.00
+  Subtotal   : $360.00
+  Impuesto   : +$25.20
+  TOTAL      : $385.20
+══════════════════════════════════════════════
+
